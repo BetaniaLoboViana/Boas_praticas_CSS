@@ -1,0 +1,30 @@
+.btn-default {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+}
+
+.btn-green {
+   
+    color: black;
+    background-color: green;
+}
+
+.btn-blue {
+   
+    color: white;
+    background-color: blue;
+}
+
+/*qual tamanho de tela  vai aparecer algo*/
+@media (max-width: 800px) {
+    .btn-blue {
+        background-color: aqua;
+    }
+}
+
+@media (max-width: 500px) {
+    .btn-blue {
+        background-color: purple;
+    }
+}
